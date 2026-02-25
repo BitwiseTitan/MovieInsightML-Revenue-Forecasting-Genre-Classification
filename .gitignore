@@ -1,0 +1,8 @@
+*.csv
+*.pkl
+*.tflite
+*.pb
+tf_classification_model/
+tf_regression_model/
+__pycache__/
+.ipynb_checkpoints/
